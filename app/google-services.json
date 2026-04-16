@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037949396471",
+    "project_id": "project-bdcc-e5340",
+    "storage_bucket": "project-bdcc-e5340.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037949396471:android:a8f978c7e4f379f041baf2",
+        "android_client_info": {
+          "package_name": "com.example.quiz_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvu42FozX5UcM6XO0gVz4umFZenqGaDf8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

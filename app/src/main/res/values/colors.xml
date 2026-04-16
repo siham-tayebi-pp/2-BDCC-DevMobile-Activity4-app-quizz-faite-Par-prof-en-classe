@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#9C27B0</color>          <!-- violet accent -->
+    <color name="colorPrimary">#673AB7</color>         <!-- violet principal -->
+    <color name="colorPrimaryDark">#512DA8</color>     <!-- violet plus foncé -->
+    <color name="white">#FFFFFF</color>                <!-- blanc -->
+    <color name="cyan">#00BCD4</color>                 <!-- cyan -->
+    <color name="blue">#2196F3</color>                 <!-- bleu -->
+    <color name="black">#000000</color>                <!-- noir -->
+</resources>
